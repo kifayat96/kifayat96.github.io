@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kifayatullah portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for an AI student and developer. Visitors read about him, open his live Android games, Chrome extensions and web apps, see projects in development, his skills, and contact links. It looks like an illustrated night-time poster with a round navy ink-style logo portrait, layered mountains, a phone and a laptop, then clean project cards. Also called a personal site, developer portfolio or online resume.">
+<meta name="description" content="Kifayatullah: BS Artificial Intelligence student and developer from Pakistan. Android games, Chrome extensions, AI apps and automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf7f2,#0c1129);
+--ink:light-dark(#121833,#eef0fa);
+--soft:light-dark(#4a5170,#aeb4d0);
+--card:light-dark(#ffffff,#151c3d);
+--line:light-dark(#e6e0d6,#262f58);
+--night:#121833;
+--accent:#ff5a3c;
+--accent2:light-dark(#c73a1f,#ff7a5f);
+--live:light-dark(#0f7a4a,#4fd69a);
+--dev:light-dark(#9a5a00,#ffbf5c);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;font-size:15px}
+.btn.main{background:var(--accent);color:#fff}
+.btn.main:hover{background:#e6472a}
+.btn.ghost{border-color:currentColor}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--night);color:#eef0fa;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+nav .logo{font-family:Sora,sans-serif;font-weight:800;font-size:19px;text-decoration:none;margin-right:auto}
+nav .logo span{color:var(--accent)}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:#c9cde4}
+nav .links a:hover{color:#fff;background:#ffffff14}
+nav .btn{min-height:40px;padding:0 16px}
+@media(max-width:640px){nav .links{order:3;width:100%}}
+
+/* hero */
+.hero{background:var(--night);color:#eef0fa;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.face{display:block;width:clamp(130px,16vw,180px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;margin-bottom:22px;box-shadow:0 0 0 6px #121833,0 0 0 9px #ff5a3c}
+.hello{color:#ffb199;font-weight:600;margin:0 0 10px}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800}
+.hero .role{font-size:clamp(18px,2.2vw,22px);color:#c9cde4;margin:16px 0 8px;max-width:34em}
+.hero .where{color:#9aa0c2;margin:0 0 26px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ghost{color:#eef0fa}
+.art{align-self:end}
+.art svg{display:block;width:100%;height:auto}
+
+/* stats */
+.stats{background:var(--accent);color:#fff;padding-block:22px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat b{display:block;font-family:Sora,sans-serif;font-size:clamp(28px,4vw,40px);line-height:1}
+.stat span{font-size:15px}
+
+/* sections */
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.head h2{font-size:clamp(30px,4vw,44px)}
+.head p{margin:0;color:var(--soft);max-width:36em}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.about p{font-size:17px;max-width:68ch}
+.facts{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.facts li span:first-child{color:var(--soft)}
+.facts li span:last-child{font-weight:600;text-align:right}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .top{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.card h3{font-size:20px}
+.card .kind{font-size:14px;color:var(--soft);margin:2px 0 0}
+.card p{margin:0}
+.tag{flex:none;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;border:1.5px solid currentColor}
+.tag.live{color:var(--live)}
+.tag.dev{color:var(--dev)}
+.tag.uni{color:var(--soft)}
+.tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tech span{font-size:13px;background:light-dark(#f3eee6,#1e2650);padding:3px 9px;border-radius:6px}
+.card a.go{font-weight:600;color:var(--accent2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.card a.go:hover{text-decoration:underline}
+.sub{font-family:Sora,sans-serif;font-size:22px;margin:40px 0 16px}
+.sub:first-of-type{margin-top:0}
+
+.skills{background:light-dark(#f3eee6,#10173a)}
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:26px}
+.sk h3{font-size:18px;margin-bottom:12px}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:15px}
+
+.work .rows{display:grid;gap:0;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr);gap:8px}}
+.row h3{font-size:19px}
+.row .when{color:var(--soft);font-size:15px;margin-top:4px}
+.row ul{margin:0;padding-left:20px}
+.row li{margin-bottom:6px}
+.row a{color:var(--accent2);font-weight:600}
+
+.contact{background:var(--night);color:#eef0fa}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact h2{font-size:clamp(32px,4.5vw,48px)}
+.contact p{color:#c9cde4;max-width:34em}
+.mail{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:22px 0}
+.mail .addr{font-family:Sora,sans-serif;font-size:clamp(17px,2.4vw,22px);overflow-wrap:anywhere}
+#copy{background:transparent;color:#eef0fa;border:2px solid #eef0fa;border-radius:999px;min-height:44px;padding:0 16px;font:600 15px Inter,sans-serif;cursor:pointer}
+.socials{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:480px){.socials{grid-template-columns:minmax(0,1fr)}}
+.socials a{display:flex;flex-direction:column;justify-content:center;min-height:68px;padding:12px 16px;border:1px solid #2c3566;border-radius:14px;text-decoration:none;background:#182052}
+.socials a:hover{border-color:var(--accent)}
+.socials b{font-size:16px}
+.socials span{font-size:14px;color:#9aa0c2;overflow-wrap:anywhere}
+footer{background:var(--night);color:#9aa0c2;border-top:1px solid #222a57;padding:20px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Kifayat<span>ullah</span></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn main" href="Kifayatullah-CV.pdf" target="_blank" rel="noopener">Download CV</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <img class="face" src="me.jpg" alt="Portrait of Kifayatullah" width="600" height="600">
+      <p class="hello">Hi, I'm</p>
+      <h1>Kifayatullah</h1>
+      <p class="role">AI student and developer. I build and ship Android games, Chrome extensions and AI-powered apps on my own, from idea to store release.</p>
+      <p class="where">BS Artificial Intelligence, University of Agriculture Peshawar · Peshawar, Pakistan</p>
+      <div class="cta">
+        <a class="btn main" href="#projects">See my work</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 640 440" role="img">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121833"/><stop offset="1" stop-color="#3a2a5c"/></linearGradient>
+          <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset="1" stop-color="#ff5a3c"/></linearGradient>
+          <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3a7a"/><stop offset="1" stop-color="#151c3d"/></linearGradient>
+        </defs>
+        <rect width="640" height="440" fill="url(#sky)"/>
+        <g fill="#fff" opacity=".8"><circle cx="60" cy="50" r="1.6"/><circle cx="150" cy="96" r="1.2"/><circle cx="230" cy="40" r="1.8"/><circle cx="330" cy="80" r="1.2"/><circle cx="420" cy="34" r="1.5"/><circle cx="600" cy="110" r="1.3"/><circle cx="110" cy="150" r="1"/><circle cx="380" cy="140" r="1"/></g>
+        <circle cx="520" cy="86" r="38" fill="#ffe3d6"/>
+        <circle cx="536" cy="78" r="34" fill="#121833" opacity=".9"/>
+        <path d="M0 300 L90 210 L150 250 L240 160 L330 240 L400 190 L500 260 L560 220 L640 270 V440 H0Z" fill="#2c2550"/>
+        <path d="M240 160 L270 190 L255 186 L240 200 L226 188 L215 192Z" fill="#c9c3e6" opacity=".6"/>
+        <path d="M0 340 L70 290 L160 330 L260 270 L360 330 L450 290 L560 340 L640 310 V440 H0Z" fill="#1d1a3e"/>
+        <path d="M0 400 L120 360 L260 392 L420 352 L640 392 V440 H0Z" fill="#0f1330"/>
+        <!-- laptop -->
+        <g transform="translate(70 248)">
+          <rect x="0" y="0" width="260" height="160" rx="10" fill="#0b0f24"/>
+          <rect x="10" y="10" width="240" height="140" rx="4" fill="url(#scr)"/>
+          <g font-family="monospace" font-size="11">
+            <text x="22" y="34" fill="#ff8a70">import</text><text x="70" y="34" fill="#eef0fa">tensorflow as tf</text>
+            <text x="22" y="54" fill="#7fd4ff">model</text><text x="62" y="54" fill="#eef0fa">= tf.keras.Sequential([</text>
+            <text x="36" y="74" fill="#eef0fa">Conv2D(32, 3),</text>
+            <text x="36" y="94" fill="#eef0fa">Dense(10)])</text>
+            <text x="22" y="114" fill="#9ae6b4">accuracy: 0.94</text>
+          </g>
+          <rect x="22" y="124" width="90" height="8" rx="4" fill="#2c3566"/><rect x="22" y="124" width="70" height="8" rx="4" fill="#ff5a3c"/>
+          <path d="M-22 160 H282 L268 176 H-8Z" fill="#0b0f24"/>
+          <path d="M-22 160 H282" stroke="#3a4680" stroke-width="2"/>
+        </g>
+        <!-- phone with game -->
+        <g transform="translate(400 170) rotate(6)">
+          <rect x="0" y="0" width="128" height="240" rx="18" fill="#0b0f24"/>
+          <rect x="8" y="14" width="112" height="212" rx="10" fill="#1b2350"/>
+          <circle cx="86" cy="62" r="18" fill="url(#glow)" opacity=".95"/>
+          <path d="M8 170 L40 140 L70 162 L100 132 L120 150 V226 H8Z" fill="#0d1230"/>
+          <rect x="8" y="186" width="112" height="40" fill="#080b1f"/>
+          <!-- ninja -->
+          <g transform="translate(38 140)" fill="#05070f">
+            <circle cx="12" cy="6" r="7"/>
+            <path d="M5 12 H19 L22 32 H2Z"/>
+            <path d="M3 32 L0 46 H6 L9 34Z M21 32 L24 46 H18 L15 34Z"/>
+            <path d="M19 16 L36 4" stroke="#05070f" stroke-width="3"/>
+            <path d="M16 3 L30 1" stroke="#ff5a3c" stroke-width="2"/>
+          </g>
+          <!-- lantern -->
+          <g transform="translate(84 118)"><path d="M4 0 V6" stroke="#ffb199" stroke-width="1.5"/><rect x="-2" y="6" width="12" height="16" rx="4" fill="url(#glow)"/></g>
+          <rect x="44" y="5" width="40" height="4" rx="2" fill="#2c3566"/>
+        </g>
+        <!-- floating icons: puzzle + extension -->
+        <g transform="translate(350 70)">
+          <rect width="88" height="56" rx="12" fill="#ffffff" opacity=".95"/>
+          <rect x="12" y="12" width="16" height="32" rx="3" fill="#ff5a3c"/><rect x="36" y="20" width="16" height="24" rx="3" fill="#7fd4ff"/><rect x="60" y="28" width="16" height="16" rx="3" fill="#ffbf5c"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="stats" aria-label="Quick numbers">
+  <div class="wrap">
+    <div class="stat"><b>2</b><span>games live on Google Play</span></div>
+    <div class="stat"><b>2</b><span>Chrome extensions live</span></div>
+    <div class="stat"><b>4</b><span>Fiverr gigs live</span></div>
+    <div class="stat"><b>2027</b><span>BS Artificial Intelligence, expected May</span></div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <div class="head"><h2>About me</h2></div>
+      <p>I'm a final-year BS Artificial Intelligence student and a hands-on builder. I study Machine Learning, Deep Learning, Computer Vision and NLP, and I put them to work in real products that people can download and use.</p>
+      <p>I design, code, test and publish my own Android games and apps, build Chrome extensions, and make AI web and mobile apps with the Gemini API. I also take freelance work in AI automation, chatbots, web scraping and Chrome extensions.</p>
+      <p>I'm a native Urdu and Pashto speaker, so I can also review and improve AI output for language, tone and cultural fit.</p>
+    </div>
+    <div>
+      <ul class="facts" aria-label="Quick facts">
+      <li><span>Degree</span><span>BS Artificial Intelligence</span></li>
+      <li><span>University</span><span>University of Agriculture Peshawar</span></li>
+      <li><span>Graduation</span><span>Expected May 2027</span></li>
+      <li><span>Based in</span><span>Peshawar, Pakistan</span></li>
+      <li><span>Languages</span><span>Urdu, Pashto (native), English</span></li>
+      <li><span>Open to</span><span>Freelance, remote work, internships</span></li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <div class="head"><h2>Projects</h2><p>Everything marked Live can be opened or downloaded today.</p></div>
+    <h3 class="sub">Published</h3>
+    <div class="grid" id="live"></div>
+    <h3 class="sub">In development</h3>
+    <div class="grid" id="dev"></div>
+    <h3 class="sub">Academic</h3>
+    <div class="grid" id="uni"></div>
+  </div>
+</section>
+
+<section class="band skills" id="skills">
+  <div class="wrap">
+    <div class="head"><h2>Skills</h2></div>
+    <div class="sk" id="sk"></div>
+  </div>
+</section>
+
+<section class="band work" id="experience">
+  <div class="wrap">
+    <div class="head"><h2>Experience</h2></div>
+    <div class="rows">
+      <div class="row">
+        <div><h3>Freelance AI &amp; automation developer</h3><p class="when"><a href="https://www.fiverr.com/kifayatullah121" target="_blank" rel="noopener">Fiverr</a> and Upwork</p></div>
+        <ul>
+          <li>Four live Fiverr gigs: AI automation, website AI chatbots, Python web scraping and Chrome extension development.</li>
+          <li>Delivered a paid client order: fixed a Facebook post-filter Chrome extension and upgraded it to Manifest V3.</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div><h3>Independent game &amp; app developer</h3><p class="when">Google Play and Chrome Web Store</p></div>
+        <ul>
+          <li>Take games and apps from idea to public release: code, art, store listing, closed testing, ads (AdMob) and marketing.</li>
+          <li>Run my own Google Play developer account and Chrome Web Store developer account.</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div><h3>AI video creator</h3><p class="when">YouTube and Facebook</p></div>
+        <ul>
+          <li>Make short videos with AI image, video and voice tools, refining prompts until the output is right.</li>
+          <li>An Arabic 3D human-anatomy video I made reached about 57,000 views on Facebook.</li>
+          <li>YouTube: <a href="https://www.youtube.com/@TheAutomationStudent" target="_blank" rel="noopener">The Automation Student</a> (project demos) and <a href="https://www.youtube.com/@CountryClassC" target="_blank" rel="noopener">Country Class</a> (animated Shorts).</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div><h3>Education</h3><p class="when">7th semester · expected May 2027</p></div>
+        <ul>
+          <li>BS Artificial Intelligence, University of Agriculture Peshawar.</li>
+          <li>Focus: Machine Learning, Deep Learning, Computer Vision and Natural Language Processing.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's work together</h2>
+      <p>Have a project, a freelance task or a remote role? Send me an email and I'll get back to you.</p>
+      <div class="mail">
+        <a class="addr" href="mailto:kifayatullah9611@gmail.com">kifayatullah9611@gmail.com</a>
+        <button id="copy" type="button">Copy email</button>
+      </div>
+      <a class="btn main" href="Kifayatullah-CV.pdf" target="_blank" rel="noopener">Download my CV</a>
+    </div>
+    <ul class="socials" id="so"></ul>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Kifayatullah</span><span>Peshawar, Pakistan</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const live=[
+ {n:'Dhaba Chai Sort: Tea Puzzle',k:'Android game · Google Play',d:'A desi chai-themed colour sort puzzle. I took it from idea through closed testing to a public Play Store release.',t:['Unity','C#','Android','AdMob'],u:'https://play.google.com/store/apps/details?id=com.chaiandcode.chaisort',l:'Get it on Google Play'},
+ {n:'Lantern Ninja: Shadow Quest',k:'Android game · Google Play',d:'A 2D shadow-style action platformer with its own story and world. World 1 has 15 levels and a boss fight; v1.1 added smoother controls and wall climbing.',t:['Unity 6','C#','Android'],u:'https://play.google.com/store/apps/details?id=com.chaiandcode.lanternninja',l:'Get it on Google Play'},
+ {n:'AI Chat Exporter',k:'Chrome extension · Chrome Web Store',d:'Exports ChatGPT and Claude chats to PDF, Word and Markdown. Free, with a Pro lifetime license.',t:['JavaScript','Manifest V3'],u:'https://chromewebstore.google.com/detail/ai-chat-exporter-chatgpt/cddbknckmhiaeffmpoihglaahmedcece',l:'Add to Chrome'},
+ {n:'Table to Excel',k:'Chrome extension · Chrome Web Store',d:'Exports any website table to Excel or CSV, with duplicate removal.',t:['JavaScript','Manifest V3'],u:'https://chromewebstore.google.com/detail/looafobkicbpdmfiokimkbeaapojgcbb',l:'Add to Chrome'},
+ {n:'Pharmacy Copilot',k:'AI web app',d:'Reviews pharmacy documents for compliance, with login, monthly usage limits, document-type auto-detection and a deadline tracker.',t:['Next.js','Supabase','Gemini API','Vercel'],u:'https://pharmacy-copilot.vercel.app/',l:'Open the app'},
+ {n:'Excel/CSV Data Cleaner',k:'Digital product · Gumroad',d:'A small tool that removes duplicates and cleans Excel and CSV files, sold as a download.',t:['Python','Data cleaning'],u:'https://kifayat825.gumroad.com/',l:'See it on Gumroad'}
+];
+const dev=[
+ {n:'BoloBiz AI',k:'Android app',d:'A voice-first AI assistant for small shopkeepers: speak sales, expenses and credit (udhaar) in your own language and the app records and reports them. Preparing the Play Store release.',t:['React Native (Expo)','Gemini API','Cloudflare Workers']},
+ {n:'INSWING',k:'3D cricket game',d:'A cricket strategy game with AI features. The first playable version runs; now improving 3D players and animations.',t:['Unity 3D','C#','Meshy AI']},
+ {n:'Desi Bike Ride 3D',k:'Open-world driving game',d:'Drive the real roads of Buner, Pakistan, with levels, tasks and traffic-rule penalties.',t:['Unity 3D','C#']},
+ {n:'Shaheen Skies',k:'Arcade shooter',d:'A vertical jet shooter with Pakistani truck-art styled planes, made for players worldwide.',t:['HTML5','Phaser']}
+];
+const uni=[
+ {n:'CropSentry AI',k:'Final year project',d:'AI crop disease detection from leaf images, with treatment advice for farmers.',t:['Computer Vision','Deep Learning']},
+ {n:'Deepfake Video Detection',k:'Deep learning project',d:'A model trained on the FaceForensics++ dataset to tell real videos from deepfakes.',t:['Deep Learning','FaceForensics++']}
+];
+const tagOf={live:['live','Live'],dev:['dev','In development'],uni:['uni','Academic']};
+const card=(p,s)=>`<article class="card"><div class="top"><div><h3>${esc(p.n)}</h3><p class="kind">${esc(p.k)}</p></div><span class="tag ${tagOf[s][0]}">${tagOf[s][1]}</span></div><p>${esc(p.d)}</p>${p.u?`<a class="go" href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.l)} →</a>`:''}<div class="tech">${p.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`;
+document.getElementById('live').innerHTML=live.map(p=>card(p,'live')).join('');
+document.getElementById('dev').innerHTML=dev.map(p=>card(p,'dev')).join('');
+document.getElementById('uni').innerHTML=uni.map(p=>card(p,'uni')).join('');
+
+const sk=[
+ ['AI & machine learning',['Machine Learning','Deep Learning','Computer Vision','NLP','LLM chatbots','Gemini API','Prompt writing','AI output review']],
+ ['Programming',['Python','JavaScript','C#','Git & GitHub']],
+ ['Web & apps',['Next.js','React Native (Expo)','Supabase','Cloudflare Workers','Vercel','Chrome extensions (MV3)']],
+ ['Games',['Unity 2D & 3D','Phaser','AdMob','Google Play Console']],
+ ['Data & automation',['Web scraping','Data cleaning','Excel & CSV automation']],
+ ['AI creative tools',['ElevenLabs','Google Flow','Meshy AI','CapCut']]
+];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const so=[
+ ['LinkedIn','kifayat-ullah-17a922225','https://www.linkedin.com/in/kifayat-ullah-17a922225'],
+ ['Fiverr','Hire me: 4 gigs','https://www.fiverr.com/kifayatullah121'],
+ ['GitHub','kifayat96','https://github.com/kifayat96'],
+ ['Kaggle','kifayatullah8','https://www.kaggle.com/kifayatullah8'],
+ ['YouTube','The Automation Student','https://www.youtube.com/@TheAutomationStudent'],
+ ['YouTube','Country Class','https://www.youtube.com/@CountryClassC'],
+ ['Gumroad','My digital products','https://kifayat825.gumroad.com/']
+];
+document.getElementById('so').innerHTML=so.map(([b,s,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(b)}</b><span>${esc(s)}</span></a></li>`).join('');
+
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('kifayatullah9611@gmail.com');btn.textContent='Copied';}
+  catch(e){btn.textContent='Select and copy the address';}
+  setTimeout(()=>{btn.textContent='Copy email'},2000);
+});
+}
+</script>
+</body>
+</html>
