@@ -3,9 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kifayatullah portfolio</title>
+<title>Kifayatullah | AI Developer: Games, Chrome Extensions, AI Apps</title>
 <meta name="claude:search" content="A personal portfolio website for an AI student and developer from Pakistan. Visitors read about him, open his live Android games, Chrome extensions and web apps, see projects in development, his skills, and contact links. It looks like a dark midnight-blue page with a glowing truck-art colour band of saffron, pink and teal, a big name with a typing tagline, a round ink-style logo portrait in a spinning colour ring, and glassy project cards. Also called a personal site, developer portfolio or online resume.">
-<meta name="description" content="Kifayatullah: BS Artificial Intelligence student and developer from Pakistan. Android games, Chrome extensions, AI apps and automation.">
+<meta name="description" content="Kifayatullah: AI developer and BS Artificial Intelligence student from Peshawar, Pakistan. Android games on Google Play, Chrome extensions, AI apps, chatbots, web scraping and automation. Open to freelance and remote work.">
+<meta name="author" content="Kifayatullah">
+<meta name="theme-color" content="#0e1230">
+<link rel="canonical" href="https://kifayat96.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://kifayat96.github.io/">
+<meta property="og:title" content="Kifayatullah | AI Developer">
+<meta property="og:description" content="Android games, Chrome extensions, AI apps and automation. Open to freelance and remote work.">
+<meta property="og:image" content="https://kifayat96.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kifayatullah, AI developer, with his ink portrait">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kifayatullah | AI Developer">
+<meta name="twitter:description" content="Android games, Chrome extensions, AI apps and automation.">
+<meta name="twitter:image" content="https://kifayat96.github.io/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffb627'/%3E%3Cstop offset='.5' stop-color='%23ff3d7f'/%3E%3Cstop offset='1' stop-color='%2319d3c5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230e1230'/%3E%3Ccircle cx='32' cy='32' r='22' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='28' text-anchor='middle' fill='%230e1230'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="me.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Kifayatullah","url":"https://kifayat96.github.io/","image":"https://kifayat96.github.io/me.jpg","jobTitle":"AI Developer","email":"mailto:kifayatullah9611@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Peshawar","addressCountry":"PK"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Agriculture Peshawar"},"knowsAbout":["Artificial Intelligence","Machine Learning","Chrome extensions","Unity game development","Web scraping","AI automation"],"sameAs":["https://www.linkedin.com/in/kifayat-ullah-17a922225","https://www.fiverr.com/kifayatullah121","https://github.com/kifayat96","https://www.kaggle.com/kifayatullah8","https://www.youtube.com/@TheAutomationStudent","https://kifayat825.gumroad.com/"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -154,19 +174,73 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 footer{padding:26px 0 34px;color:var(--faint);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
+/* AI layer: neural canvas, cursor glow, progress, tilt */
+#net{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.9}
+.hero .wrap{z-index:1}
+.glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(255,61,127,.13),rgba(25,211,197,.06) 40%,transparent 68%);transform:translate3d(-999px,-999px,0);transition:opacity .3s;mix-blend-mode:screen}
+.bar{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad);z-index:30}
+.tilt{transform-style:preserve-3d;will-change:transform}
+.card,.svc{--mx:50%;--my:50%}
+.card::after,.svc::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(380px circle at var(--mx) var(--my),rgba(255,255,255,.09),transparent 45%)}
+.card:hover::after,.svc:hover::after{opacity:1}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:600 14px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:rgba(25,211,197,.09);border:1px solid rgba(25,211,197,.28);padding:9px 14px;border-radius:999px;margin-bottom:22px}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 rgba(25,211,197,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(25,211,197,0)}100%{box-shadow:0 0 0 0 rgba(25,211,197,0)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:38px;max-width:640px}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 16px;backdrop-filter:blur(6px)}
+.stat b{display:block;font:800 clamp(28px,3.4vw,38px)/1 "Bricolage Grotesque",sans-serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:14px;color:var(--muted);margin-top:6px;line-height:1.3}
+
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:20px}
+.svc{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px;transition:transform .2s,border-color .2s,background .2s}
+.svc:hover{border-color:rgba(255,255,255,.24);background:var(--surface2)}
+.ico{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(255,182,39,.2),rgba(255,61,127,.2) 50%,rgba(25,211,197,.2));border:1px solid var(--line)}
+.ico svg{width:26px;height:26px;stroke:var(--text);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:23px;font-weight:700}
+.svc p{color:#d3d6f2;font-size:17px}
+.svc .from{margin-top:auto;padding-top:6px;font-size:15px;color:var(--faint)}
+.svc .from b{color:var(--saffron)}
+.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.steps li{counter-increment:s;border-top:2px solid transparent;border-image:var(--grad) 1;padding:14px 4px 0;color:var(--muted);font-size:16px}
+.steps li::before{content:"0" counter(s);display:block;font:800 15px ui-monospace,Menlo,Consolas,monospace;color:var(--saffron);margin-bottom:4px}
+.steps b{display:block;color:var(--text);font-size:18px}
+.hire-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+
+/* whatsapp + floating button */
+.wa{background:#25d366!important;color:#06240f!important;box-shadow:0 8px 28px -10px #25d366!important}
+.btn svg{width:20px;height:20px;flex:none}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:10px;min-height:58px;padding:0 22px 0 18px;border-radius:999px;text-decoration:none;font:700 16px Figtree,sans-serif;color:#14112b;background:var(--grad);box-shadow:0 14px 40px -12px rgba(255,61,127,.9);transition:transform .2s;animation:fabin .6s 1.2s both}
+.fab:hover{transform:translateY(-3px) scale(1.03)}
+.fab.wa-on{background:#25d366;color:#06240f;box-shadow:0 14px 40px -12px rgba(37,211,102,.9)}
+.fab svg{width:26px;height:26px}
+.fab::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(255,255,255,.35);animation:ring 2.6s 2s infinite}
+@keyframes ring{70%{box-shadow:0 0 0 14px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+@keyframes fabin{from{opacity:0;transform:translateY(30px)}}
+@media(max-width:480px){.fab span{display:none}.fab{padding:0;width:60px;justify-content:center}}
+footer{padding-bottom:100px}
+
 /* one gentle reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.ring{animation:none}.type .cur{animation:none}.card,.btn{transition:none}}
+.card.rv.in,.svc.rv.in{transition:opacity .6s ease,transform .18s ease-out,border-color .2s,background .2s}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.ring{animation:none}.type .cur,.kicker::before,.fab,.fab::after{animation:none}.card,.btn,.svc{transition:none}#net,.glow{display:none}}
 </style>
 </head>
 <body>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<div class="glow" id="glow" aria-hidden="true"></div>
 
 <nav aria-label="Main">
   <div class="wrap">
     <a class="logo" href="#top"><i aria-hidden="true"></i>Kifayatullah</a>
     <div class="links">
       <a href="#about">About</a>
+      <a href="#services">Services</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
@@ -177,22 +251,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </nav>
 
 <header class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
     <div>
+      <p class="kicker">AI developer · open to work</p>
       <p class="hi">Hi, I'm</p>
-      <h1>Kifayatullah</h1>
+      <h1 id="nm" aria-label="Kifayatullah">Kifayatullah</h1>
       <p class="type" aria-live="off"><span class="w" id="tw">I build Android games</span><span class="cur" aria-hidden="true"></span></p>
       <p class="lead">An AI student and developer from Peshawar, Pakistan. I take my games, Chrome extensions and AI apps from idea all the way to a public release.</p>
       <div class="cta">
         <a class="btn main" href="#projects">See my work</a>
-        <a class="btn ghost" href="#contact">Hire me</a>
+        <a class="btn ghost" href="#contact" data-hire>Hire me</a>
       </div>
-      <ul class="chips" aria-label="Quick numbers">
-        <li><b>2</b> games on Google Play</li>
-        <li><b>2</b> Chrome extensions</li>
-        <li><b>4</b> Fiverr gigs live</li>
-        <li>BS AI, graduating <b>2027</b></li>
-      </ul>
+      <div class="stats" aria-label="Quick numbers">
+        <div class="stat"><b data-n="6">6</b><span>projects live today</span></div>
+        <div class="stat"><b data-n="2">2</b><span>games on Google Play</span></div>
+        <div class="stat"><b data-n="2">2</b><span>Chrome extensions</span></div>
+        <div class="stat"><b data-n="57" data-s="K">57K</b><span>views on one AI video</span></div>
+      </div>
     </div>
     <div class="photo">
       <div class="ring"><img src="me.jpg" alt="Ink drawing of Kifayatullah" width="600" height="600"></div>
@@ -218,6 +294,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <li><span>Languages</span><span>Urdu, Pashto (native), English</span></li>
       <li><span>Open to</span><span>Freelance, remote work, internships</span></li>
     </ul>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head rv"><h2>What I can do for you</h2><p>Send me your idea. I reply with a clear plan, a price and a delivery date.</p></div>
+    <div class="svcs">
+      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h6M4 17h10"/><circle cx="18" cy="12" r="3"/><path d="M14 7l4 5-4 5"/></svg></div><h3>AI automation</h3><p>Connect your apps and let AI do the repeated work: reading forms, sorting data, writing replies and reports.</p><p class="from">On Fiverr from <b>$90</b></p></article>
+      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></div><h3>AI chatbot for your website</h3><p>A chatbot trained on your business that answers customers day and night, in their language.</p><p class="from">Fiverr gig live</p></article>
+      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M8 11h6M11 8v6"/></svg></div><h3>Python web scraping</h3><p>Clean data from any website, delivered as Excel or CSV, with duplicates removed.</p><p class="from">Fiverr gig live</p></article>
+      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M5 16l4-2.5M19 16l-4-2.5"/></svg></div><h3>Chrome extensions</h3><p>A custom extension built or fixed for Manifest V3, ready for the Chrome Web Store.</p><p class="from">Fiverr gig live</p></article>
+      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></svg></div><h3>Games and Android apps</h3><p>2D and 3D games and Android apps, from idea to Play Store release with ads set up.</p><p class="from">2 games already live</p></article>
+    </div>
+    <ol class="steps rv" aria-label="How I work">
+      <li><b>Talk</b>You tell me what you need</li>
+      <li><b>Plan</b>I send the plan and price</li>
+      <li><b>Build</b>You see progress as I work</li>
+      <li><b>Deliver</b>Tested, on time, with fixes</li>
+    </ol>
+    <div class="hire-row rv" id="hire-row"></div>
   </div>
 </section>
 
@@ -266,6 +362,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div>
         <h2>Let's build something together</h2>
         <p>Have a project, a freelance task or a remote role? Send me an email and I'll get back to you.</p>
+        <div class="mail" id="wa-contact"></div>
         <div class="mail">
           <a class="addr" href="mailto:kifayatullah9611@gmail.com">kifayatullah9611@gmail.com</a>
           <button id="copy" class="btn ghost" type="button">Copy email</button>
@@ -278,6 +375,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </section>
 
 <div class="band-art thin" aria-hidden="true"></div>
+<a class="fab" id="fab" href="mailto:kifayatullah9611@gmail.com?subject=Project%20inquiry"></a>
 <footer><div class="wrap"><span>© 2026 Kifayatullah</span><span>Made in Peshawar, Pakistan</span></div></footer>
 
 <script>
@@ -354,6 +452,75 @@ if(reduce||!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('
 else{
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
   els.forEach(e=>io.observe(e));
+}
+// ===== contact: put your WhatsApp number here (country code, digits only, e.g. 923001234567) =====
+const WA='';
+const waMsg=encodeURIComponent("Hi Kifayatullah, I saw your portfolio and I have a project for you.");
+const waUrl=WA?`https://wa.me/${WA}?text=${waMsg}`:'';
+const mailUrl='mailto:kifayatullah9611@gmail.com?subject=Project%20inquiry';
+const icWA='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
+const icMail='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg>';
+const fab=document.getElementById('fab');
+if(waUrl){fab.href=waUrl;fab.target='_blank';fab.rel='noopener';fab.classList.add('wa-on');fab.innerHTML=icWA+'<span>Chat on WhatsApp</span>';fab.setAttribute('aria-label','Chat with Kifayatullah on WhatsApp');}
+else{fab.innerHTML=icMail+'<span>Hire me</span>';fab.setAttribute('aria-label','Email Kifayatullah about a project');}
+const hr=document.getElementById('hire-row');
+hr.innerHTML=(waUrl?`<a class="btn main wa" href="${waUrl}" target="_blank" rel="noopener">${icWA}Message me on WhatsApp</a>`:'')+`<a class="btn ${waUrl?'ghost':'main'}" href="${mailUrl}">${icMail}Email me your project</a><a class="btn ghost" href="https://www.fiverr.com/kifayatullah121" target="_blank" rel="noopener">Hire me on Fiverr</a>`;
+const wc=document.getElementById('wa-contact');
+if(waUrl){wc.innerHTML=`<a class="btn main wa" href="${waUrl}" target="_blank" rel="noopener">${icWA}WhatsApp me</a>`;}else wc.remove();
+if(waUrl)document.querySelectorAll('[data-hire]').forEach(a=>{a.href=waUrl;a.target='_blank';a.rel='noopener';});
+
+const fine=matchMedia('(pointer: fine)').matches;
+// scroll progress
+const bar=document.getElementById('bar');
+const onScroll=()=>{const h=document.documentElement;bar.style.transform=`scaleX(${h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)})`;};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+if(!reduce){
+  // name decode effect
+  const nm=document.getElementById('nm'),full=nm.textContent,glyph='01<>/{}#*+=AIX';
+  let f=0;nm.setAttribute('aria-hidden','false');
+  const dec=()=>{f++;const k=Math.floor(f/2.2);nm.textContent=full.split('').map((c,i)=>i<k?c:glyph[(Math.random()*glyph.length)|0]).join('');if(k<full.length)requestAnimationFrame(dec);else nm.textContent=full;};
+  dec();
+
+  // counters
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,n=+el.dataset.n,sfx=el.dataset.s||'',t0=performance.now(),d=1400;
+    const step=t=>{const p=Math.min(1,(t-t0)/d),v=Math.round(n*(1-Math.pow(1-p,3)));el.textContent=v+sfx;if(p<1)requestAnimationFrame(step);};el.textContent='0'+sfx;requestAnimationFrame(step);}),{threshold:.6});
+  document.querySelectorAll('[data-n]').forEach(el=>cio.observe(el));
+
+  // neural network background
+  const cv=document.getElementById('net'),cx=cv.getContext('2d'),hero=document.querySelector('.hero');
+  let W=0,H=0,dpr=1,pts=[],run=false,mouse={x:-1e4,y:-1e4};
+  const cols=['255,182,39','255,61,127','25,211,197'];
+  const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(Math.min(90,Math.max(28,W*H/16000)));pts=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:1.2+Math.random()*1.8,c:cols[(Math.random()*3)|0]}));};
+  const LINK=140;
+  const draw=()=>{if(!run)return;cx.clearRect(0,0,W,H);
+    for(const p of pts){const dx=mouse.x-p.x,dy=mouse.y-p.y,d=Math.hypot(dx,dy);if(d<180){p.x+=dx*.012;p.y+=dy*.012;}
+      p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
+    for(let i=0;i<pts.length;i++){const a=pts[i];
+      for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<LINK){cx.strokeStyle=`rgba(${a.c},${(1-d/LINK)*.32})`;cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();}}
+      const dm=Math.hypot(a.x-mouse.x,a.y-mouse.y);if(dm<200){cx.strokeStyle=`rgba(255,255,255,${(1-dm/200)*.45})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(mouse.x,mouse.y);cx.stroke();}
+      cx.fillStyle=`rgba(${a.c},.9)`;cx.beginPath();cx.arc(a.x,a.y,a.r,0,7);cx.fill();}
+    requestAnimationFrame(draw);};
+  size();let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(size,200);});
+  hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;});
+  hero.addEventListener('pointerleave',()=>{mouse.x=mouse.y=-1e4;});
+  new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!run){run=true;requestAnimationFrame(draw);}else if(!v)run=false;}).observe(hero);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)run=false;else{const r=hero.getBoundingClientRect();if(r.bottom>0&&!run){run=true;requestAnimationFrame(draw);}}});
+
+  if(fine){
+    // cursor glow
+    const g=document.getElementById('glow');let gx=-999,gy=-999,tx=-999,ty=-999,ga=false;
+    addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;if(!ga){ga=true;requestAnimationFrame(gl);}},{passive:true});
+    const gl=()=>{gx+=(tx-gx)*.18;gy+=(ty-gy)*.18;g.style.transform=`translate3d(${gx}px,${gy}px,0)`;if(Math.abs(tx-gx)+Math.abs(ty-gy)>.5)requestAnimationFrame(gl);else ga=false;};
+    // tilt + spotlight on cards
+    document.querySelectorAll('.card,.svc').forEach(c=>{
+      c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+        c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');
+        c.style.transform=`perspective(900px) rotateX(${(.5-y)*7}deg) rotateY(${(x-.5)*7}deg) translateY(-4px)`;});
+      c.addEventListener('pointerleave',()=>{c.style.transform='';});
+    });
+  }
 }
 }
 </script>
