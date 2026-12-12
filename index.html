@@ -230,6 +230,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .steps b{display:block;color:var(--text);font-size:18px}
 .hire-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 
+.svc .btn{margin-top:auto;align-self:flex-start;min-height:44px;padding:0 16px;font-size:15px}
+.svc .from{margin-top:0;padding-top:0}
+.svc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.svc ul li{font-size:13.5px;background:rgba(255,255,255,.07);padding:4px 10px;border-radius:8px;color:var(--muted)}
+.how{margin-top:56px}
+.how h3{font-size:26px;margin-bottom:4px}
+.ctaband{margin-top:48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:clamp(24px,4vw,40px);border-radius:26px;background:linear-gradient(120deg,rgba(106,168,255,.2),rgba(167,139,250,.16) 50%,rgba(46,230,214,.14));border:1px solid var(--line)}
+.ctaband h3{font-size:clamp(26px,3.4vw,36px)}
+.ctaband p{color:var(--muted);margin-top:6px}
+.ctaband .hire-row{margin-top:0}
 /* whatsapp + floating button */
 .wa{background:#25d366!important;color:#06240f!important;box-shadow:0 8px 28px -10px #25d366!important}
 .btn svg{width:20px;height:20px;flex:none}
@@ -258,8 +268,8 @@ footer{padding-bottom:100px}
   <div class="wrap">
     <a class="logo" href="#top"><img src="me.jpg" alt="" width="40" height="40">Kifayatullah</a>
     <div class="links">
-      <a href="#about">About</a>
       <a href="#services">Services</a>
+      <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
@@ -277,10 +287,10 @@ footer{padding-bottom:100px}
       <p class="hi">Hi, I'm</p>
       <h1 id="nm" aria-label="Kifayatullah">Kifayatullah</h1>
       <p class="type" aria-live="off"><span class="w" id="tw">I build Android games</span><span class="cur" aria-hidden="true"></span></p>
-      <p class="lead">An AI student and developer from Peshawar, Pakistan. I take my games, Chrome extensions and AI apps from idea all the way to a public release.</p>
+      <p class="lead">I build games, mobile apps, AI chatbots and automation tools for people and businesses, from idea all the way to launch. Tell me what you need and get a quote on WhatsApp.</p>
       <div class="cta">
-        <a class="btn main" href="#projects">See my work</a>
-        <a class="btn ghost" href="#contact" data-hire>Hire me</a>
+        <a class="btn main" href="#contact" data-hire>Get a quote</a>
+        <a class="btn ghost" href="#services">See my services</a>
       </div>
       <div class="stats" aria-label="Quick numbers">
         <div class="stat"><b data-n="6">6</b><span>projects live today</span></div>
@@ -307,10 +317,30 @@ footer{padding-bottom:100px}
 <div class="band-art" aria-hidden="true"></div>
 <div class="marq" aria-hidden="true"><div class="mtrack" id="mtrack"></div></div>
 
+<section id="services" class="hire">
+  <div class="wrap">
+    <div class="head rv"><p class="eyebrow">01 · Hire me</p><h2>What I can build for you</h2><p>Need a game, an app, a chatbot or a tool for your business? Pick a service and message me on WhatsApp. I reply with a clear plan, a price and a delivery date.</p></div>
+    <div class="svcs" id="svcs"></div>
+    <div class="how rv">
+      <h3>How it works</h3>
+      <ol class="steps" aria-label="How it works">
+        <li><b>Message me</b>Tell me your idea on WhatsApp or email</li>
+        <li><b>Get a quote</b>I send the plan, price and date</li>
+        <li><b>I build it</b>You see progress and give feedback</li>
+        <li><b>Launch</b>Delivered, tested and live, with fixes</li>
+      </ol>
+    </div>
+    <div class="ctaband rv">
+      <div><h3>Have an idea? Let's build it.</h3><p>Send one message. No forms, no waiting.</p></div>
+      <div class="hire-row" id="hire-row"></div>
+    </div>
+  </div>
+</section>
+
 <section class="about" id="about">
   <div class="wrap">
     <div class="txt rv">
-      <div class="head"><p class="eyebrow">01 · About</p><h2>About me</h2></div>
+      <div class="head"><p class="eyebrow">02 · About</p><h2>About me</h2></div>
       <p>I'm a final-year BS Artificial Intelligence student and a hands-on builder. I study Machine Learning, Deep Learning, Computer Vision and NLP, and I use them in real products that people can download and use.</p>
       <p>I design, code, test and publish my own Android games and apps, build Chrome extensions, and make AI web and mobile apps with the Gemini API. I also take freelance work in AI automation, chatbots, web scraping and Chrome extensions.</p>
       <p>I'm a native Urdu and Pashto speaker, so I can also review and improve AI output for language, tone and cultural fit.</p>
@@ -323,26 +353,6 @@ footer{padding-bottom:100px}
       <li><span>Languages</span><span>Urdu, Pashto (native), English</span></li>
       <li><span>Open to</span><span>Freelance, remote work, internships</span></li>
     </ul>
-  </div>
-</section>
-
-<section id="services">
-  <div class="wrap">
-    <div class="head rv"><p class="eyebrow">02 · Services</p><h2>What I can do for you</h2><p>Send me your idea. I reply with a clear plan, a price and a delivery date.</p></div>
-    <div class="svcs">
-      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h6M4 17h10"/><circle cx="18" cy="12" r="3"/><path d="M14 7l4 5-4 5"/></svg></div><h3>AI automation</h3><p>Connect your apps and let AI do the repeated work: reading forms, sorting data, writing replies and reports.</p><p class="from">On Fiverr from <b>$90</b></p></article>
-      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></div><h3>AI chatbot for your website</h3><p>A chatbot trained on your business that answers customers day and night, in their language.</p><p class="from">Fiverr gig live</p></article>
-      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M8 11h6M11 8v6"/></svg></div><h3>Python web scraping</h3><p>Clean data from any website, delivered as Excel or CSV, with duplicates removed.</p><p class="from">Fiverr gig live</p></article>
-      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M5 16l4-2.5M19 16l-4-2.5"/></svg></div><h3>Chrome extensions</h3><p>A custom extension built or fixed for Manifest V3, ready for the Chrome Web Store.</p><p class="from">Fiverr gig live</p></article>
-      <article class="svc rv tilt"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></svg></div><h3>Games and Android apps</h3><p>2D and 3D games and Android apps, from idea to Play Store release with ads set up.</p><p class="from">2 games already live</p></article>
-    </div>
-    <ol class="steps rv" aria-label="How I work">
-      <li><b>Talk</b>You tell me what you need</li>
-      <li><b>Plan</b>I send the plan and price</li>
-      <li><b>Build</b>You see progress as I work</li>
-      <li><b>Deliver</b>Tested, on time, with fixes</li>
-    </ol>
-    <div class="hire-row rv" id="hire-row"></div>
   </div>
 </section>
 
@@ -492,6 +502,31 @@ const icMail='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="cu
 const fab=document.getElementById('fab');
 if(waUrl){fab.href=waUrl;fab.target='_blank';fab.rel='noopener';fab.classList.add('wa-on');fab.innerHTML=icWA+'<span>Chat on WhatsApp</span>';fab.setAttribute('aria-label','Chat with Kifayatullah on WhatsApp');}
 else{fab.innerHTML=icMail+'<span>Hire me</span>';fab.setAttribute('aria-label','Email Kifayatullah about a project');}
+
+const ic={
+ game:'<rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/>',
+ app:'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
+ bot:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/>',
+ auto:'<path d="M4 7h10M4 12h6M4 17h10"/><circle cx="18" cy="12" r="3"/><path d="M14 7l4 5-4 5"/>',
+ ext:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M5 16l4-2.5M19 16l-4-2.5"/>',
+ data:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>',
+ play:'<path d="M5 3.5v17l14-8.5z"/>',
+ ads:'<path d="M3 11v2a2 2 0 0 0 2 2h2l5 4V5L7 9H5a2 2 0 0 0-2 2z"/><path d="M16 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+ web:'<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>'
+};
+const svcs=[
+ ['game','Mobile games','2D and 3D Android games in Unity: gameplay, levels, menus and sound, ready for players.',['Unity','C#','Android'],'2 of my games are live on Google Play'],
+ ['app','Mobile and web apps','Android apps and web apps for your idea or your business, with login, database and a clean design.',['React Native','Next.js','Supabase'],''],
+ ['bot','AI chatbots','A chatbot that knows your business and answers your customers day and night, on your website, in their language.',['Gemini API','LLMs'],'Fiverr gig live'],
+ ['auto','AI automation and custom tools','Let AI do the repeated work: reading forms and documents, sorting data, writing replies and reports.',['Python','AI APIs'],'On Fiverr from $90'],
+ ['ext','Chrome extensions','A custom browser extension built from scratch, or an old one fixed and upgraded to Manifest V3.',['JavaScript','Manifest V3'],'2 of my extensions are live'],
+ ['data','Web scraping and data cleaning','Data collected from websites and cleaned up, delivered as Excel or CSV with duplicates removed.',['Python','Excel','CSV'],'Fiverr gig live'],
+ ['play','Play Store publishing','I take your game or app to Google Play: build, store listing, screenshots, testing and launch.',['Play Console','AAB'],'I have launched my own games'],
+ ['ads','Ads and monetization','Earn from your app or game with AdMob banner, interstitial and rewarded ads, set up the right way.',['AdMob'],''],
+ ['web','Websites','A fast, modern website for you or your business, like this one, that works on every phone.',['HTML','CSS','JavaScript'],'']
+];
+const quote=n=>waUrl?`https://wa.me/${WA}?text=${encodeURIComponent(`Hi Kifayatullah, I saw your portfolio. I need help with: ${n}. Can you give me a quote?`)}`:`mailto:kifayatullah9611@gmail.com?subject=${encodeURIComponent('Quote: '+n)}`;
+document.getElementById('svcs').innerHTML=svcs.map(([k,n,d,t,f])=>`<article class="svc"><div class="ico"><svg viewBox="0 0 24 24">${ic[k]}</svg></div><h3>${esc(n)}</h3><p>${esc(d)}</p><ul>${t.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${f?`<p class="from">${esc(f)}</p>`:''}<a class="btn ${waUrl?'main wa':'ghost'}" href="${quote(n)}"${waUrl?' target="_blank" rel="noopener"':''}>${waUrl?icWA:icMail}Get a quote</a></article>`).join('');
 const hr=document.getElementById('hire-row');
 hr.innerHTML=(waUrl?`<a class="btn main wa" href="${waUrl}" target="_blank" rel="noopener">${icWA}Message me on WhatsApp</a>`:'')+`<a class="btn ${waUrl?'ghost':'main'}" href="${mailUrl}">${icMail}Email me your project</a><a class="btn ghost" href="https://www.fiverr.com/kifayatullah121" target="_blank" rel="noopener">Hire me on Fiverr</a>`;
 const wc=document.getElementById('wa-contact');
