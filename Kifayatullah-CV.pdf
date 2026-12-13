@@ -132,7 +132,7 @@ endobj
 /URI (https\072\057\057kifayat96\056github\056io\057Microsoft\055Azure\055AI\055Fundamentals\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 164.6 172.9134 174.9 ]
+/Rect [ 22.67717 165.1 172.9134 175.1 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -146,7 +146,7 @@ endobj
 /URI (https\072\057\057www\056coursera\056org\057account\057accomplishments\057verify\0577P4QBPVETO7L)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 141.8 172.9134 152.1 ]
+/Rect [ 22.67717 122.5 172.9134 132.5 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -160,7 +160,7 @@ endobj
 /URI (https\072\057\057www\056coursera\056org\057account\057accomplishments\057verify\0578K72X29KOAHX)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 131.4 172.9134 141.7 ]
+/Rect [ 22.67717 112.6 172.9134 122.6 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -174,7 +174,7 @@ endobj
 /URI (https\072\057\057www\056coursera\056org\057account\057accomplishments\057verify\057PI64D2GO7OZE)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 121 172.9134 131.3 ]
+/Rect [ 22.67717 102.7 172.9134 112.7 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -188,7 +188,7 @@ endobj
 /URI (https\072\057\057www\056coursera\056org\057account\057accomplishments\057verify\0571VZTGWS3WU1K)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 110.6 172.9134 120.9 ]
+/Rect [ 22.67717 92.8 172.9134 102.8 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -202,7 +202,7 @@ endobj
 /URI (https\072\057\057www\056coursera\056org\057account\057accomplishments\057verify\057KQJOS2MDKIGD)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 100.2 172.9134 110.5 ]
+/Rect [ 22.67717 82.9 172.9134 92.9 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -216,7 +216,7 @@ endobj
 /URI (https\072\057\057digiskills\056pk\057verify)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 77.4 172.9134 87.7 ]
+/Rect [ 22.67717 61.6 172.9134 71.6 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -230,7 +230,7 @@ endobj
 /URI (https\072\057\057digiskills\056pk\057verify)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 67 172.9134 77.3 ]
+/Rect [ 22.67717 51.7 172.9134 61.7 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -244,7 +244,7 @@ endobj
 /URI (https\072\057\057kifayat96\056github\056io\057PythonX\055Python\055Programming\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 22.67717 44.2 172.9134 54.5 ]
+/Rect [ 22.67717 41.8 172.9134 51.8 ]
 /Subtype /Link
 /Type /Annot
 /P 3 0 R
@@ -812,7 +812,7 @@ endstream
 endobj
 24 0 obj
 <<
-/Length 2147
+/Length 2330
 >>
 stream
 q
@@ -842,8 +842,8 @@ n
 S
 1 1 1 rg
 BT
-/F2-0 7.9 Tf
-9.48 TL
+/F2-0 7.6 Tf
+9.12 TL
 ET
 BT
 1 0 0 1 22.67717 177 Tm
@@ -852,167 +852,182 @@ T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 166.6 Tm
+1 0 0 1 22.67717 167.1 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 166.6 Tm
+1 0 0 1 32.17717 167.1 Tm
 (Azure AI Fundamentals) Tj
 T*
 ET
 1 1 1 rg
 BT
-/F2-0 7.9 Tf
-9.48 TL
+/F2-0 7.6 Tf
+9.12 TL
 ET
 BT
-1 0 0 1 22.67717 154.2 Tm
+1 0 0 1 22.67717 155.7 Tm
+(PM Youth Programme\054 2026) Tj
+T*
+ET
+0.862745 0.901961 0.937255 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 22.67717 145.8 Tm
+<7f> Tj
+T*
+ET
+BT
+1 0 0 1 32.17717 145.8 Tm
+(ACT AI National AI Training) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F2-0 7.6 Tf
+9.12 TL
+ET
+BT
+1 0 0 1 22.67717 134.4 Tm
 (Coursera\054 2026) Tj
 T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 143.8 Tm
+1 0 0 1 22.67717 124.5 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 143.8 Tm
+1 0 0 1 32.17717 124.5 Tm
 (Supervised Machine Learning) Tj
 T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 133.4 Tm
+1 0 0 1 22.67717 114.6 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 133.4 Tm
+1 0 0 1 32.17717 114.6 Tm
 (Advanced Learning Algorithms) Tj
 T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 123 Tm
+1 0 0 1 22.67717 104.7 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 123 Tm
+1 0 0 1 32.17717 104.7 Tm
 (Intro to Data Science in Python) Tj
 T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 112.6 Tm
+1 0 0 1 22.67717 94.8 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 112.6 Tm
+1 0 0 1 32.17717 94.8 Tm
 (Programming for Everybody \050Python\051) Tj
 T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 102.2 Tm
+1 0 0 1 22.67717 84.9 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 102.2 Tm
+1 0 0 1 32.17717 84.9 Tm
 (Build a Website with WordPress) Tj
 T*
 ET
 1 1 1 rg
 BT
-/F2-0 7.9 Tf
-9.48 TL
+/F2-0 7.6 Tf
+9.12 TL
 ET
 BT
-1 0 0 1 22.67717 89.8 Tm
-(DigiSkills\056pk\054 2026) Tj
+1 0 0 1 22.67717 73.5 Tm
+(DigiSkills\056pk and Python X\054 2026) Tj
 T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 79.4 Tm
+1 0 0 1 22.67717 63.6 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 79.4 Tm
+1 0 0 1 32.17717 63.6 Tm
 (AI Using Python \050ID 8MXFJKRMK\051) Tj
 T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 69 Tm
+1 0 0 1 22.67717 53.7 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 69 Tm
+1 0 0 1 32.17717 53.7 Tm
 (Digital Marketing \050ID 683GBNRMK\051) Tj
-T*
-ET
-1 1 1 rg
-BT
-/F2-0 7.9 Tf
-9.48 TL
-ET
-BT
-1 0 0 1 22.67717 56.6 Tm
-(Python X\054 2026) Tj
 T*
 ET
 0.862745 0.901961 0.937255 rg
 BT
-/F1-0 8.3 Tf
-9.96 TL
+/F1-0 8 Tf
+9.6 TL
 ET
 BT
-1 0 0 1 22.67717 46.2 Tm
+1 0 0 1 22.67717 43.8 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 32.17717 46.2 Tm
-(Python Programming) Tj
+1 0 0 1 32.17717 43.8 Tm
+(Python Programming \050Python X\051) Tj
 T*
 ET
 Q
@@ -1039,13 +1054,13 @@ xref
 0000004932 00000 n 
 0000005183 00000 n 
 0000005434 00000 n 
-0000005683 00000 n 
-0000005934 00000 n 
-0000006185 00000 n 
-0000006382 00000 n 
-0000006577 00000 n 
-0000006816 00000 n 
-0000020580 00000 n 
+0000005685 00000 n 
+0000005935 00000 n 
+0000006184 00000 n 
+0000006381 00000 n 
+0000006578 00000 n 
+0000006817 00000 n 
+0000020581 00000 n 
 trailer
 <<
 /Size 25
@@ -1054,5 +1069,5 @@ trailer
 /ID [ <9b3d9ed68fef658609c2869f63471527> <9b3d9ed68fef658609c2869f63471527> ]
 >>
 startxref
-22780
+22964
 %%EOF
